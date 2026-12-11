@@ -1,10 +1,10 @@
-[🇬🇧 Read in English](ot-incident-response_en.md) | 🇫🇷 Version Française
+﻿[🇬🇧 Read in English](ot-incident-response_en.md) | 🇫🇷 Version Française
 
 # Playbook de Réponse aux Incidents OT
 
 ## 1. L'État d'Esprit OT vs IT
 Dans une attaque par rançongiciel IT, le playbook standard consiste à déconnecter les machines infectées du réseau pour éviter la propagation. 
-Dans un environnement OT, **vous ne pouvez pas simplement débrancher une machine en marche.** Cela pourrait provoquer une explosion physique, détruire des équipements ou blesser un opérateur. La sécurité (humaine et environnementale) passe toujours avant la sécurité des données.
+Dans un environnement OT, **vous ne pouvez pas sput in place débrancher une machine en marche.** Cela pourrait provoquer une explosion physique, détruire des équipements ou blesser un opérateur. La sécurité (humaine et environnementale) passe toujours avant la sécurité des données.
 
 ## 2. Le Scénario
 Une note de rançon apparaît sur l'IHM (Interface Homme-Machine) du SCADA de l'usine. Les attaquants prétendent avoir verrouillé les stations d'ingénierie et menacent d'arrêter la ligne de production.

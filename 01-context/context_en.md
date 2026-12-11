@@ -1,4 +1,4 @@
-[🇫🇷 Lire en Français](context_fr.md) | 🇬🇧 English Version
+﻿[🇫🇷 Lire en Français](context_fr.md) | 🇬🇧 English Version
 
 # Context: IT/OT Convergence at a Manufacturing Plant
 

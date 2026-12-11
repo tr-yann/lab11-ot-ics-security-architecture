@@ -1,4 +1,4 @@
-[🇫🇷 Lire en Français](purdue-model_fr.md) | 🇬🇧 English Version
+﻿[🇫🇷 Lire en Français](purdue-model_fr.md) | 🇬🇧 English Version
 
 # The Purdue Model for Industrial Control Systems
 

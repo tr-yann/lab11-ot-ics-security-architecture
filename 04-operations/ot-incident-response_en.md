@@ -1,4 +1,4 @@
-[🇫🇷 Lire en Français](ot-incident-response_fr.md) | 🇬🇧 English Version
+﻿[🇫🇷 Lire en Français](ot-incident-response_fr.md) | 🇬🇧 English Version
 
 # OT Incident Response Playbook
 

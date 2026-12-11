@@ -1,4 +1,4 @@
-# Lab 11: OT/ICS Security Architecture
+﻿# Lab 11: OT/ICS Security Architecture
 
 🇬🇧 English Version (Scroll down for 🇫🇷 French Version)
 
@@ -6,7 +6,7 @@
 A manufacturing plant connects its Operational Technology (OT) network to the corporate IT network to enable remote monitoring and predictive maintenance. While this improves efficiency, it exposes industrial control systems (ICS) to ransomware and nation-state attacks. The CISO and Plant Manager need an architecture that enables IT/OT convergence while strictly adhering to the Purdue Model and IEC 62443 standards.
 
 ## Key Features
-- **Purdue Model Implementation:** Designing the network segmentation from Level 0 (Physical Process) to Level 5 (Enterprise Network).
+- **Purdue Model put in placeation:** Designing the network segmentation from Level 0 (Physical Process) to Level 5 (Enterprise Network).
 - **Virtualized OT Environment:** A Docker-based simulation of an Industrial Control System (Modbus protocol) to demonstrate the risks of IT/OT convergence.
 - **OT Incident Response:** A specialized playbook for responding to cyber incidents in an industrial environment (where safety and uptime are more critical than data confidentiality).
 - **IEC 62443 Mapping:** Aligning the architecture with the international standard for industrial automation and control systems security.
@@ -14,7 +14,7 @@ A manufacturing plant connects its Operational Technology (OT) network to the co
 ## Repository Structure
 - `01-context/`: The manufacturing plant scenario.
 - `02-architecture/`: The Purdue Model and network segmentation.
-- `03-implementation/`: Docker Compose and the simulated PLC.
+- `03-put in placeation/`: Docker Compose and the simulated PLC.
 - `04-operations/`: OT Incident Response runbooks.
 - `05-governance/`: IEC 62443 control mapping.
 
@@ -39,7 +39,7 @@ Une usine de fabrication connecte son réseau de Technologie Opérationnelle (OT
 ## Structure du Répertoire
 - `01-context/` : Le scénario de l'usine de fabrication.
 - `02-architecture/` : Le Modèle Purdue et la segmentation réseau.
-- `03-implementation/` : Docker Compose et le PLC simulé.
+- `03-put in placeation/` : Docker Compose et le PLC simulé.
 - `04-operations/` : Runbooks de réponse aux incidents OT.
 - `05-governance/` : Mapping des contrôles IEC 62443.
 
