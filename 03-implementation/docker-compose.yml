@@ -1,0 +1,14 @@
+version: "3.8"
+
+services:
+  # Simulates a Programmable Logic Controller (PLC)
+  virtual_plc:
+    image: python:3.10-slim
+    container_name: lab11-plc
+    ports:
+      - "5020:5020" # Standard Modbus port is 502, mapped to 5020 to avoid admin rights
+    volumes:
+      - ./plc_sim.py:/app/plc_sim.py
+    working_dir: /app
+    command: python plc_sim.py
+    # In a real OT network, this would be on an isolated VLAN (Level 1)
