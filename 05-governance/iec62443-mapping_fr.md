@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](iec62443-mapping_en.md) | 🇫🇷 Version Française
+﻿[Read in English](iec62443-mapping_en.md) | Version Française
 
 # Mapping des Contrôles IEC 62443
 
@@ -22,3 +22,4 @@ Le cœur de l'IEC 62443 est le modèle "Zones and Conduits" (Zones et Conduits),
 
 ## 4. Le Principe "La Sécurité d'Abord"
 Tout contrôle implémenté doit être évalué par rapport au risque de dommage physique. Un patch logiciel qui fait planter un PLC est pire que la vulnérabilité qu'il corrige. C'est pourquoi les environnements OT nécessitent des tests rigoureux dans un environnement de staging avant le déploiement.
+

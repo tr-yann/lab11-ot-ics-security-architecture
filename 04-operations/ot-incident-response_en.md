@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](ot-incident-response_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](ot-incident-response_fr.md) | English Version
 
 # OT Incident Response Playbook
 
@@ -28,3 +28,4 @@ A ransomware note appears on the SCADA HMI (Human-Machine Interface) at the plan
 ### Phase 4: Reporting
 1. **NIS2 Reporting:** Because this is an essential entity, report the incident to the national authority (ANSSI) within the required timeline.
 2. **Regulatory Bodies:** If environmental safety was breached, notify the local environmental agency.
+

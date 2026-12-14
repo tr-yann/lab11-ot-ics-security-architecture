@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](context_en.md) | 🇫🇷 Version Française
+﻿[Read in English](context_en.md) | Version Française
 
 # Contexte : Convergence IT/OT dans une Usine de Fabrication
 
@@ -19,3 +19,4 @@ Historiquement, le réseau OT était "isolé" (complètement déconnecté d'Inte
 1. **Segmentation :** Une conception qui applique strictement la frontière entre l'IT et l'OT (en utilisant une Zone Démilitarisée ou DMZ).
 2. **Visibilité :** La capacité de surveiller le trafic réseau OT sans perturber les opérations industrielles.
 3. **La Sécurité d'Abord :** Tout plan de réponse aux incidents de sécurité doit prioriser la sécurité humaine et la disponibilité physique sur la confidentialité des données.
+

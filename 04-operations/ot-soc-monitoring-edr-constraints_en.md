@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](ot-soc-monitoring-edr-constraints_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](ot-soc-monitoring-edr-constraints_fr.md) | English Version
 
 # OT SOC, Monitoring and EDR Constraints
 
@@ -36,3 +36,4 @@ In OT, safety, availability and process integrity come before confidentiality an
 - Forward OT alerts to the central SOC with asset criticality and process context.
 - Maintain a separate runbook for OT incidents.
 - Train SOC analysts on OT safety and escalation rules.
+

@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](purdue-model_en.md) | 🇫🇷 Version Française
+﻿[Read in English](purdue-model_en.md) | Version Française
 
 # Le Modèle Purdue pour les Systèmes de Contrôle Industriels
 
@@ -34,3 +34,4 @@ Le Modèle Purdue (qui fait partie de la norme ISA-95) est une architecture de r
 ## 3. La Règle d'Or de la Sécurité OT
 **Ne jamais autoriser la communication directe entre le Niveau 4 (IT d'Entreprise) et le Niveau 3 (Opérations OT).** 
 Si un utilisateur du réseau d'entreprise a besoin de voir les données des machines, il interroge l'historien de la DMZ, pas le serveur SCADA directement. Cela empêche une infection par rançongiciel sur l'ordinateur portable d'un employé de se propager sur le plancher de l'usine.
+

@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](purdue-model_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](purdue-model_fr.md) | English Version
 
 # The Purdue Model for Industrial Control Systems
 
@@ -34,3 +34,4 @@ The Purdue Model (part of the ISA-95 standard) is a reference architecture that 
 ## 3. The Golden Rule of OT Security
 **Never allow direct communication between Level 4 (Corporate IT) and Level 3 (OT Operations).** 
 If a user in the corporate network needs to see machine data, they query the DMZ historian, not the SCADA server directly. This prevents a ransomware infection on an employee's laptop from spreading to the factory floor.
+

@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](retrospective_en.md) | 🇫🇷 Version Française
+﻿[Read in English](retrospective_en.md) | Version Française
 
 # Retour d'Expérience : Lab 11
 
@@ -13,3 +13,4 @@
 ## Risques Résiduels
 - Le PLC virtuel dans Docker n'a pas la même latence réelle ou les mêmes contraintes matérielles qu'un PLC physique Siemens ou Rockwell.
 - La conformité IEC 62443 nécessite un inventaire complet des actifs et un schéma réseau de l'usine physique, ce qui est souvent absent dans les usines plus anciennes.
+

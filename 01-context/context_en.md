@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](context_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](context_fr.md) | English Version
 
 # Context: IT/OT Convergence at a Manufacturing Plant
 
@@ -19,3 +19,4 @@ Historically, the OT network was "air-gapped" (completely disconnected from the 
 1. **Segmentation:** A design that strictly enforces the boundary between IT and OT (using a Demilitarized Zone or DMZ).
 2. **Visibility:** The ability to monitor OT network traffic without disrupting industrial operations.
 3. **Safety First:** Any security incident response plan must prioritize human safety and physical uptime over data confidentiality.
+

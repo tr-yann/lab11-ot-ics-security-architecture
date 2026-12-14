@@ -1,6 +1,6 @@
 ﻿# Lab 11: OT ICS Security Architecture
 
-🇬🇧 English Version (Scroll down for 🇫🇷 French Version)
+English Version (Scroll down for French Version)
 
 ## Business Problem
 A manufacturing plant connects its Operational Technology (OT) network to the corporate IT network to enable remote monitoring and predictive maintenance. While this improves efficiency, it exposes industrial control systems (ICS) to ransomware and nation-state attacks. The CISO and Plant Manager need an architecture that enables IT/OT convergence while strictly adhering to the Purdue Model and IEC 62443 standards.
@@ -21,7 +21,7 @@ A manufacturing plant connects its Operational Technology (OT) network to the co
 ---
 
 <details>
-<summary><b>🇫🇷 Cliquez ici pour lire la version française</b></summary>
+<summary><b>Cliquez ici pour lire la version française</b></summary>
 
 <br>
 
@@ -50,3 +50,4 @@ Une usine de fabrication connecte son réseau de Technologie Opérationnelle (OT
 
 **Additional artifacts:** OT SOC monitoring and EDR constraints under 04-operations.
 **Artefacts additionnels :** supervision SOC OT et contraintes EDR dans 04-operations.
+

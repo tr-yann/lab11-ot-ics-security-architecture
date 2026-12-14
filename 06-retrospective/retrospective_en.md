@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](retrospective_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](retrospective_fr.md) | English Version
 
 # Retrospective: Lab 11
 
@@ -13,3 +13,4 @@
 ## Residual Risks
 - The virtual PLC in Docker does not have the same real-world latency or hardware constraints as a physical Siemens or Rockwell PLC.
 - IEC 62443 compliance requires a full asset inventory and network diagram of the physical plant, which is often missing in older factories.
+

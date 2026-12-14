@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](iec62443-mapping_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](iec62443-mapping_fr.md) | English Version
 
 # IEC 62443 Control Mapping
 
@@ -22,4 +22,5 @@ The core of IEC 62443 is the "Zones and Conduits" model, which aligns perfectly 
 
 ## 4. The "Safety First" Principle
 Any control put in placeed must be evaluated against the risk of physical harm. A software patch that crashes a PLC is worse than the vulnerability it fixes. This is why OT environments require rigorous testing in a staging environment before deployment.
+
 

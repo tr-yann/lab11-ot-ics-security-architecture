@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](ot-incident-response_en.md) | 🇫🇷 Version Française
+﻿[Read in English](ot-incident-response_en.md) | Version Française
 
 # Playbook de Réponse aux Incidents OT
 
@@ -28,3 +28,4 @@ Une note de rançon apparaît sur l'IHM (Interface Homme-Machine) du SCADA de l'
 ### Phase 4 : Déclaration
 1. **Déclaration NIS2 :** Parce qu'il s'agit d'une entité essentielle, signalez l'incident à l'autorité nationale (ANSSI) dans les délais requis.
 2. **Autorités Réglementaires :** Si la sécurité environnementale a été compromise, informez l'agence environnementale locale.
+

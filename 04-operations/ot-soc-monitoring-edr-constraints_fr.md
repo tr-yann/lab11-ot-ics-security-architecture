@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](ot-soc-monitoring-edr-constraints_en.md) | 🇫🇷 Version Française
+﻿[Read in English](ot-soc-monitoring-edr-constraints_en.md) | Version Française
 
 # Contraintes SOC OT, Supervision et EDR
 
@@ -36,3 +36,4 @@ En OT, la sûreté, la disponibilité et l'intégrité du processus priment sur 
 - Transmettre les alertes OT au SOC central avec criticité et contexte processus.
 - Tenir un runbook séparé pour les incidents OT.
 - Former les analystes SOC aux règles de sûreté et d'escalade OT.
+
