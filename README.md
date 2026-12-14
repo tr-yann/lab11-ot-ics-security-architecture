@@ -1,4 +1,4 @@
-﻿# Lab 11: OT/ICS Security Architecture
+﻿# Lab 11: OT ICS Security Architecture
 
 🇬🇧 English Version (Scroll down for 🇫🇷 French Version)
 
@@ -25,7 +25,7 @@ A manufacturing plant connects its Operational Technology (OT) network to the co
 
 <br>
 
-# Lab 11 : Architecture de Sécurité OT/ICS
+# Lab 11 : Architecture de Sécurité OT ICS
 
 ## Le Problème Métier
 Une usine de fabrication connecte son réseau de Technologie Opérationnelle (OT) au réseau informatique de l'entreprise (IT) pour permettre la surveillance à distance et la maintenance prédictive. Bien que cela améliore l'efficacité, cela expose les systèmes de contrôle industriels (ICS) aux rançongiciels et aux attaques d'États-nations. Le CISO et le Directeur de l'Usine ont besoin d'une architecture qui permet la convergence IT/OT tout en respectant strictement le Modèle Purdue et les normes IEC 62443.
@@ -45,3 +45,8 @@ Une usine de fabrication connecte son réseau de Technologie Opérationnelle (OT
 
 </details>
 
+
+
+
+**Additional artifacts:** OT SOC monitoring and EDR constraints under 04-operations.
+**Artefacts additionnels :** supervision SOC OT et contraintes EDR dans 04-operations.
