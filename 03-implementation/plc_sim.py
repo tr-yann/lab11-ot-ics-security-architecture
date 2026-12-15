@@ -17,28 +17,38 @@ def initial_registers(count: int = 100, motor_speed: int = 100) -> list[int]:
     return [motor_speed] * count
 
 
-def run_plc() -> None:
-    # Import lazily so register-image tests do not require a Modbus server.
+def build_server_context():
+    """Build the pinned PyModbus 3.x register context."""
     from pymodbus.datastore import (
+        ModbusDeviceContext,
         ModbusSequentialDataBlock,
-        ModbusSlaveContext,
         ModbusServerContext,
     )
-    from pymodbus.server import StartTcpServer
 
+    registers = initial_registers()
+    # PyModbus 3.x maps protocol address zero from datastore address one.
+    device = ModbusDeviceContext(
+        di=ModbusSequentialDataBlock(1, [0] * len(registers)),
+        co=ModbusSequentialDataBlock(1, [0] * len(registers)),
+        hr=ModbusSequentialDataBlock(1, registers),
+        ir=ModbusSequentialDataBlock(1, [0] * len(registers)),
+    )
+    return ModbusServerContext(devices=device)
+
+
+def server_config() -> tuple[str, int]:
     host = os.getenv("PLC_BIND_HOST", "127.0.0.1")
     port = int(os.getenv("PLC_PORT", "5020"))
     if not 1 <= port <= 65535:
         raise ValueError("PLC_PORT must be between 1 and 65535")
+    return host, port
 
-    registers = initial_registers()
-    store = ModbusSlaveContext(
-        di=ModbusSequentialDataBlock(0, [0] * len(registers)),
-        co=ModbusSequentialDataBlock(0, [0] * len(registers)),
-        hr=ModbusSequentialDataBlock(0, registers),
-        ir=ModbusSequentialDataBlock(0, [0] * len(registers)),
-    )
-    context = ModbusServerContext(slaves=store, single=True)
+
+def run_plc() -> None:
+    from pymodbus.server import StartTcpServer
+
+    host, port = server_config()
+    context = build_server_context()
     print(f"Starting virtual PLC on {host}:{port}")
     print("Use only on an isolated lab network; Modbus/TCP provides no authentication.")
     StartTcpServer(context=context, address=(host, port))
