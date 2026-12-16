@@ -58,6 +58,24 @@ jobs:
           while IFS= read -r -d '' script; do
             bash -n "$script"
           done < <(find . -name '*.sh' -not -path '*/.git/*' -print0)
+      - name: Build and smoke-test the PLC container
+        run: |
+          docker build -t lab11-plc:ci 03-implementation/
+          docker run -d --name lab11-plc -e PLC_BIND_HOST=0.0.0.0 -p 127.0.0.1:5020:5020 lab11-plc:ci
+          trap 'docker rm -f lab11-plc >/dev/null 2>&1 || true' EXIT
+          python - <<'PY'
+          import socket
+          import time
+          for attempt in range(20):
+              try:
+                  with socket.create_connection(("127.0.0.1", 5020), timeout=2):
+                      print("PLC Modbus/TCP listener is reachable.")
+                      break
+              except OSError:
+                  if attempt == 19:
+                      raise
+                  time.sleep(1)
+          PY
       - name: Run automated tests
         run: |
           if find . -type f -path "*/test*.py" -not -path "*/.venv/*" | grep -q .; then
