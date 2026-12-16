@@ -15,3 +15,11 @@ Record OT asset criticality, zone/conduit, owner, passive sensor coverage, remot
 
 ### Français
 Consigner la criticité des actifs OT, zone/conduit, responsable, couverture de surveillance passive, accès distant, contraintes de sécurité et fenêtre de test autorisée. Valider les procédures d'état sûr, le mode manuel, les sauvegardes PLC/IHM et la restauration avec les responsables exploitation et sécurité. Un test de simulateur ne prouve pas l'aptitude à la production.
+
+## Practical learning | EN / FR
+
+### English
+pwn.college can reinforce Linux and system-security fundamentals relevant to engineering workstations and supporting infrastructure. It is not an OT certification or a substitute for IEC 62443 training, safety review or controlled industrial testing.
+
+### Français
+pwn.college peut renforcer les fondamentaux Linux et sécurité des systèmes utiles aux postes d'ingénierie et à l'infrastructure de support. La plateforme ne constitue ni une certification OT ni un substitut à la formation IEC 62443, à la revue de sécurité ou aux tests industriels contrôlés.
