@@ -7,3 +7,11 @@ Map IEC 62443 zones/conduits, remote access, engineering workstations, historian
 Étendre l'architecture à l'émulation d'adversaire et à la découverte accélérée par IA sans exposer les procédés de contrôle en production. Privilégier la découverte et la surveillance passives. Tout test actif exige une autorisation écrite, l'accord du responsable OT, une revue sécurité, une fenêtre de maintenance, un retour arrière testé et des critères d'arrêt.
 
 Cartographier les zones et conduits IEC 62443, accès distants, postes d'ingénierie, historiens, systèmes de sécurité et dépendances fournisseurs. Définir l'état sûr, les procédures manuelles, les sauvegardes de configurations PLC/IHM, la validation de restauration et la coordination IT/OT/sécurité/exploitation.
+
+## OT safety and recovery evidence | EN / FR
+
+### English
+Record OT asset criticality, zone/conduit, owner, passive sensor coverage, remote-access path, safety constraints and approved test window. Validate safe-state procedures, manual fallback, PLC/HMI configuration backup and restoration with operations and safety owners. Never infer production readiness from a simulator test.
+
+### Français
+Consigner la criticité des actifs OT, zone/conduit, responsable, couverture de surveillance passive, accès distant, contraintes de sécurité et fenêtre de test autorisée. Valider les procédures d'état sûr, le mode manuel, les sauvegardes PLC/IHM et la restauration avec les responsables exploitation et sécurité. Un test de simulateur ne prouve pas l'aptitude à la production.
