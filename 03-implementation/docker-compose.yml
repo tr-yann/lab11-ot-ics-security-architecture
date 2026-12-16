@@ -1,14 +1,27 @@
-version: "3.8"
-
 services:
-  # Simulates a Programmable Logic Controller (PLC)
   virtual_plc:
-    image: python:3.10-slim
+    build:
+      context: .
+      dockerfile: Dockerfile
     container_name: lab11-plc
     ports:
-      - "5020:5020" # Standard Modbus port is 502, mapped to 5020 to avoid admin rights
-    volumes:
-      - ./plc_sim.py:/app/plc_sim.py
-    working_dir: /app
-    command: python plc_sim.py
-    # In a real OT network, this would be on an isolated VLAN (Level 1)
+      - "127.0.0.1:5020:5020"
+    environment:
+      PLC_BIND_HOST: "0.0.0.0"
+      PLC_PORT: "5020"
+    restart: unless-stopped
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=16m
+    pids_limit: 64
+    mem_limit: 256m
+    healthcheck:
+      test: ["CMD-SHELL", "python -c \"import socket; s=socket.create_connection(('127.0.0.1', 5020), timeout=2); s.close()\""]
+      interval: 15s
+      timeout: 3s
+      retries: 5
+      start_period: 10s
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL

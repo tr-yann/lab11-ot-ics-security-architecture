@@ -11,6 +11,18 @@ A manufacturing plant connects its Operational Technology (OT) network to the co
 - **OT Incident Response:** A specialized playbook for responding to cyber incidents in an industrial environment (where safety and uptime are more critical than data confidentiality).
 - **IEC 62443 Mapping:** Aligning the architecture with the international standard for industrial automation and control systems security.
 
+## Run the isolated PLC simulator
+
+```bash
+cd 03-implementation
+docker compose up --build -d
+docker compose ps
+docker compose logs -f virtual_plc
+docker compose down
+```
+
+The simulator uses PyModbus 3.16.3, runs as UID 10001, drops Linux capabilities, uses a read-only container filesystem and publishes Modbus/TCP only on 127.0.0.1:5020. Modbus/TCP itself has no authentication or transport encryption; do not expose this training simulator to an operational network.
+
 ## Repository Structure
 - `01-context/`: The manufacturing plant scenario.
 - `02-architecture/`: The Purdue Model and network segmentation.
@@ -36,6 +48,18 @@ Une usine de fabrication connecte son réseau de Technologie Opérationnelle (OT
 - **Réponse aux Incidents OT :** Un playbook spécialisé pour répondre aux incidents cyber dans un environnement industriel (où la sécurité physique et la disponibilité sont plus critiques que la confidentialité des données).
 - **Mapping IEC 62443 :** Alignement de l'architecture sur la norme internationale pour la sécurité des systèmes d'automatisation et de contrôle industriels.
 
+## Exécuter le simulateur PLC isolé
+
+```bash
+cd 03-implementation
+docker compose up --build -d
+docker compose ps
+docker compose logs -f virtual_plc
+docker compose down
+```
+
+Le simulateur utilise PyModbus 3.16.3, s'exécute avec l'UID 10001, supprime les capacités Linux, utilise un système de fichiers de conteneur en lecture seule et ne publie Modbus/TCP que sur 127.0.0.1:5020. Modbus/TCP ne fournit ni authentification ni chiffrement du transport ; ne pas exposer ce simulateur pédagogique à un réseau opérationnel.
+
 ## Structure du Répertoire
 - `01-context/` : Le scénario de l'usine de fabrication.
 - `02-architecture/` : Le Modèle Purdue et la segmentation réseau.
@@ -51,3 +75,6 @@ Une usine de fabrication connecte son réseau de Technologie Opérationnelle (OT
 **Additional artifacts:** OT SOC monitoring and EDR constraints under 04-operations.
 **Artefacts additionnels :** supervision SOC OT et contraintes EDR dans 04-operations.
 
+## AI-enabled threat and resilience assurance / Assurance des menaces et de la résilience
+
+- [AI-enabled threat and resilience assurance (EN/FR)](docs/AI_ENABLED_THREAT_RESILIENCE_EN_FR.md)
