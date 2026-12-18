@@ -14,3 +14,6 @@
 - The virtual PLC in Docker does not have the same real-world latency or hardware constraints as a physical Siemens or Rockwell PLC.
 - IEC 62443 compliance requires a full asset inventory and network diagram of the physical plant, which is often missing in older factories.
 
+## Evidence and interpretation note
+
+The virtual PLC and Docker exercise demonstrate selected architecture and containment concepts only. They do not reproduce the safety, timing, vendor constraints or failure modes of a physical industrial process. Do not instruct operators to switch equipment to manual mode or disconnect network segments without site-specific procedures and approval from process-safety and OT authorities.
