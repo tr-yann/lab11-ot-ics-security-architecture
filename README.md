@@ -1,5 +1,9 @@
 ﻿# Lab 11: OT ICS Security Architecture
 
+[English](#english-version) | [Français](#french-version)
+
+<a id="english-version"></a>
+
 English Version (Scroll down for French Version)
 
 ## Business Problem
@@ -37,6 +41,7 @@ The simulator uses PyModbus 3.16.3, runs as UID 10001, drops Linux capabilities,
 
 <br>
 
+<a id="french-version"></a>
 # Lab 11 : Architecture de Sécurité OT ICS
 
 ## Le Problème Métier
