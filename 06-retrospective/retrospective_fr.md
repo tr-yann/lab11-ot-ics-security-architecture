@@ -14,3 +14,6 @@
 - Le PLC virtuel dans Docker n'a pas la même latence réelle ou les mêmes contraintes matérielles qu'un PLC physique Siemens ou Rockwell.
 - La conformité IEC 62443 nécessite un inventaire complet des actifs et un schéma réseau de l'usine physique, ce qui est souvent absent dans les usines plus anciennes.
 
+## Note sur les preuves et l'interprétation
+
+Le PLC virtuel et l'exercice Docker démontrent uniquement certains concepts d'architecture et de confinement. Ils ne reproduisent ni la sûreté, ni les contraintes temporelles et fournisseurs, ni les modes de défaillance d'un procédé industriel physique. Ne pas demander aux opérateurs de passer les équipements en mode manuel ou de déconnecter des segments réseau sans procédures propres au site et approbation des responsables OT et sécurité des procédés.
