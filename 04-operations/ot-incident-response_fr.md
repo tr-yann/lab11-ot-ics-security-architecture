@@ -1,31 +1,36 @@
-﻿[Read in English](ot-incident-response_en.md) | Version Française
+[Read in English](ot-incident-response_en.md) | Version Française
 
-# Playbook de Réponse aux Incidents OT
+# Playbook de réponse aux incidents OT
 
-## 1. L'État d'Esprit OT vs IT
-Dans une attaque par rançongiciel IT, le playbook standard consiste à déconnecter les machines infectées du réseau pour éviter la propagation. 
-Dans un environnement OT, **vous ne pouvez pas sput in place débrancher une machine en marche.** Cela pourrait provoquer une explosion physique, détruire des équipements ou blesser un opérateur. La sécurité (humaine et environnementale) passe toujours avant la sécurité des données.
+> Ce document constitue un cadre de formation et non une instruction de conduite des équipements industriels. Appliquer les procédures d'urgence du site, les règles de sécurité des procédés, les recommandations des fournisseurs et l'autorité des équipes de conduite et de sécurité. La sécurité des personnes et de l'environnement prime.
 
-## 2. Le Scénario
-Une note de rançon apparaît sur l'IHM (Interface Homme-Machine) du SCADA de l'usine. Les attaquants prétendent avoir verrouillé les stations d'ingénierie et menacent d'arrêter la ligne de production.
+## 1. Scénario et activation
+Un message de rançongiciel apparaît sur une IHM ou une station d'ingénierie. Considérer le message et l'impact annoncé comme non vérifiés. Activer le processus d'incident du site et informer le superviseur de salle de contrôle, le responsable OT, le responsable sécurité des procédés, le responsable de l'incident et les équipes d'ingénierie/fournisseurs concernées.
 
-## 3. Phases de Réponse
+## 2. Évaluation initiale
+1. Déterminer si le procédé physique reste dans son domaine de fonctionnement sûr. Les opérateurs conservent la conduite selon les procédures approuvées du site.
+2. Identifier les actifs, zones, conduits, fonctions de contrôle, systèmes de sécurité, chemins d'accès distant et dépendances affectés.
+3. Préserver les alarmes, données historisées, journaux IHM/SCADA, télémétrie réseau et enregistrements d'identité pertinents lorsque cela est sûr et possible.
+4. Ne pas demander aux opérateurs de passer en mode manuel, d'arrêter un procédé, de modifier des consignes ou de manipuler des actionneurs sur la seule base de ce playbook. Ces actions nécessitent une décision autorisée de sécurité des procédés et une procédure propre au site.
 
-### Phase 1 : Sécurité et Triage (15 Premières Minutes)
-1. **Ne pas éteindre :** Ne pas couper les PLC ou les serveurs SCADA. Cela pourrait laisser les actionneurs dans un état dangereux.
-2. **Passer en mode manuel :** Demander aux opérateurs de l'usine de passer les machines en **Mode Manuel** (en utilisant les boutons/leviers physiques) pour assurer la sécurité. 
-3. **Isoler la frontière IT-OT :** Déconnecter immédiatement la DMZ Industrielle du réseau IT de l'entreprise pour empêcher le rançongiciel de se propager à d'autres usines.
+## 3. Décision de confinement
+1. Il n'existe pas d'instruction universelle imposant de maintenir sous tension ou d'arrêter les PLC/SCADA. Le superviseur de salle de contrôle et l'autorité de sécurité des procédés décident selon l'état du procédé, les dangers et les procédures d'urgence approuvées.
+2. Ne pas déconnecter automatiquement la DMZ industrielle, les commutateurs, les liaisons PLC ou les accès distants. Évaluer le chemin d'attaque réel et les conséquences sur le procédé ; appliquer une mesure documentée et approuvée.
+3. Privilégier, lorsqu'elles sont efficaces, des mesures réversibles et strictement ciblées, telles que la désactivation d'un compte distant effectivement compromis ou la restriction d'un conduit précis, avec approbation de l'ingénierie et surveillance.
+4. Consigner la décision, l'approbateur, l'heure, l'impact attendu sur le procédé, le retour arrière et la vérification.
 
-### Phase 2 : Confinement (2 Premières Heures)
-1. **Segmentation Réseau :** Si le rançongiciel se propage dans le réseau OT, déconnecter les commutateurs réseau compromis (Niveau 2 et 3) des PLC de Niveau 1. 
-2. **Utiliser des Médias Portables :** Si vous devez transférer des données pour les forensics, utilisez des clés USB fraîchement formatées. Ne connectez pas un ordinateur portable infecté au réseau OT.
+## 4. Preuves et rétablissement
+1. Faire intervenir du personnel OT/forensique formé et utiliser des méthodes d'acquisition approuvées. Ne pas introduire de support amovible dans l'OT sauf autorisation de la procédure du site et contrôle préalable du support.
+2. Préserver la logique PLC, la configuration, les versions de firmware, les fichiers de projet d'ingénierie et les journaux pertinents avant modification lorsque cela est sûr et faisable.
+3. Ne pas effacer ni reconstruire les postes OT avant d'avoir évalué les preuves, dépendances fournisseurs, images de référence validées, licences et procédures de reprise.
+4. Restaurer uniquement à partir de sauvegardes fiables et testées. Valider la configuration, les fonctions de sécurité, les communications et le comportement du procédé avec l'ingénierie et les opérations avant toute reconnexion ou redémarrage.
+5. Reprendre la production par étapes, selon le processus de redémarrage et de gestion des changements approuvé par le site.
 
-### Phase 3 : Éradication et Rétablissement (Heures 4+)
-1. **Reconstruire à partir de zéro :** Ne tentez pas de "nettoyer" une station de travail OT infectée. Effacez-la et reconstruisez-la à partir d'une image saine.
-2. **Valider les Sauvegardes :** Restaurez les configurations SCADA à partir des sauvegardes hors ligne et immuables. Vérifiez l'intégrité du firmware du PLC avant de reconnecter.
-3. **Redémarrage Contrôlé :** Travaillez avec les ingénieurs de l'usine pour remettre les systèmes en ligne progressivement. Testez une machine à la fois avant de redémarrer la ligne de production complète.
+## 5. Déclarations réglementaires et externes
+1. Déterminer si l'entité juridique et l'activité affectées relèvent de NIS2 et si l'événement répond aux critères de caractère significatif. Identifier le CSIRT ou l'autorité compétente désigné par la transposition nationale ; ne pas présumer que l'ANSSI est toujours le destinataire.
+2. Évaluer séparément les autres régimes et obligations contractuelles applicables. Ne pas supposer que DORA s'applique à un opérateur industriel au seul motif que des systèmes financiers sont affectés.
+3. En cas d'atteinte à l'environnement, aux travailleurs ou à la sécurité publique, appliquer les procédures d'urgence et de notification sectorielles pertinentes.
+4. Conserver les décisions de périmètre, horodatages déclencheurs, approbations, transmissions et accusés de réception.
 
-### Phase 4 : Déclaration
-1. **Déclaration NIS2 :** Parce qu'il s'agit d'une entité essentielle, signalez l'incident à l'autorité nationale (ANSSI) dans les délais requis.
-2. **Autorités Réglementaires :** Si la sécurité environnementale a été compromise, informez l'agence environnementale locale.
-
+## 6. Clôture
+Ne clôturer qu'après confirmation du fonctionnement sûr par le personnel de procédé habilité, revue des actifs et chemins d'accès affectés, conservation des preuves, acceptation des risques résiduels par le responsable compétent et attribution des actions correctives avec responsables et échéances.
