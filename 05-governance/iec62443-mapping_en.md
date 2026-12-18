@@ -1,26 +1,24 @@
-﻿[Lire en Français](iec62443-mapping_fr.md) | English Version
+[Lire en Français](iec62443-mapping_fr.md) | English Version
 
 # IEC 62443 Control Mapping
 
-## 1. The Standard
-IEC 62443 is the leading international standard for Industrial Automation and Control Systems (IACS) security. Unlike ISO 27001 (which is IT-focused), IEC 62443 addresses the unique requirements of OT: safety, availability, and resilience.
+## 1. The Standard Series
+IEC 62443 is a family of international standards for industrial automation and control systems (IACS) security. Different parts address security programmes, risk assessment, system requirements and component requirements. A control mapping must identify the relevant part and requirement; a short numeric label without that context is ambiguous.
 
-## 2. The Zones and Conduits Model
-The core of IEC 62443 is the "Zones and Conduits" model, which aligns perfectly with the Purdue Model:
-- **Zones:** Groupings of physical or logical assets that share the same security requirements (e.g., the "Robotics Zone" or the "SCADA Zone").
-- **Conduits:** The communication paths between zones (e.g., the firewall between the SCADA Zone and the DMZ).
+## 2. Zones and Conduits
+The zones-and-conduits concept groups assets with common security requirements and defines controlled communication paths between them. The Purdue reference model can inform the architecture, but it does not replace an IEC 62443 risk assessment or security-level target.
 
-## 3. Key Controls Mapping
+## 3. Selected IEC 62443-3-3 System Requirements
 
-| IEC 62443 Control | Description | implementation in this Lab |
-| :--- | :--- | :--- |
-| **1.1 Human User Identification** | Ensure users have unique IDs. | Enforce unique credentials for SCADA HMI operators. No shared accounts. |
-| **1.2 Account Management** | Manage the lifecycle of accounts. | Revoke access immediately when an engineer leaves. |
-| **3.1 Communication Integrity** | Protect data in transit. | Use VPNs or encrypted tunnels for remote maintenance access. |
-| **4.1 Device Security** | Secure the physical devices (PLCs). | Enable password protection on the PLC configuration interface. Disable unused ports. |
-| **5.1 Network Segmentation** | Separate networks into zones. | put in place the DMZ between Level 3 and Level 4. Use industrial firewalls, not IT firewalls. |
+| Requirement | Description | Example implementation in this lab |
+|---|---|---|
+| **SR 1.1 – Human user identification and authentication** | Identify and authenticate human users. | Use individual accounts for SCADA and engineering users; prohibit shared operator identities where technically feasible. |
+| **SR 1.3 – Account management** | Manage user accounts through their lifecycle. | Approve, review and revoke accounts through documented joiner/mover/leaver procedures. |
+| **SR 3.1 – Communication integrity** | Protect the integrity of information in transit. | Use authenticated, integrity-protected protocols or secure tunnels for approved remote maintenance paths. |
+| **SR 4.1 – Information confidentiality** | Protect information against unauthorised disclosure. | Protect sensitive engineering data and credentials in storage and transit, according to risk and system capability. |
+| **SR 5.1 – Network segmentation** | Segment the control system into zones and conduits. | Define OT zones and tightly controlled conduits; use industrially appropriate firewalls and monitoring. |
 
-## 4. The "Safety First" Principle
-Any control put in placeed must be evaluated against the risk of physical harm. A software patch that crashes a PLC is worse than the vulnerability it fixes. This is why OT environments require rigorous testing in a staging environment before deployment.
+These are selected examples, not a complete compliance mapping. The exact applicability and target security level must be established through a site-specific risk assessment using the relevant IEC 62443 parts.
 
-
+## 4. Safety and Change Control
+Evaluate every security control and change against process-safety and availability risks. A patch or configuration change that destabilises a PLC or safety function can create greater harm than the vulnerability being addressed. Test changes in a representative environment, obtain operational approval, define rollback criteria and schedule deployment with the plant's control engineers.
