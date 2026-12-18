@@ -1,31 +1,36 @@
-﻿[Lire en Français](ot-incident-response_fr.md) | English Version
+[Lire en Français](ot-incident-response_fr.md) | English Version
 
 # OT Incident Response Playbook
 
-## 1. The OT vs. IT Mindset
-In an IT ransomware attack, the standard playbook is to disconnect the infected machines from the network to prevent spread. 
-In an OT environment, **you cannot just unplug a running machine.** Doing so could cause a physical explosion, destroy equipment, or injure an operator. Safety (Human and Environmental) always comes before Data Security.
+> This is a training framework, not an instruction to operate plant equipment. Follow site emergency procedures, process-safety rules, vendor guidance and the authority of the control-room and safety personnel. Human and environmental safety takes priority.
 
-## 2. The Scenario
-A ransomware note appears on the SCADA HMI (Human-Machine Interface) at the plant. The attackers claim they have locked the engineering workstations and threaten to shut down the production line.
+## 1. Scenario and activation
+A ransomware message appears on an HMI or engineering workstation. Treat the message and claimed impact as unverified. Activate the site incident process and notify the control-room supervisor, OT manager, process-safety lead, incident commander and relevant engineering/vendor support.
 
-## 3. Response Phases
+## 2. Initial assessment
+1. Establish whether the physical process remains within its safe operating envelope. Operators retain control under approved site procedures.
+2. Identify affected assets, zones, conduits, control functions, safety systems, remote-access paths and dependencies.
+3. Preserve alarms, historian data, HMI/SCADA logs, network telemetry and relevant identity records where safe and available.
+4. Do not instruct operators to switch to manual mode, stop a process, change setpoints or manipulate actuators solely on the basis of this playbook. Such actions require the authorised process-safety decision and site-specific procedure.
 
-### Phase 1: Safety & Triage (First 15 Minutes)
-1. **Do not power off:** Do not turn off the PLCs or the SCADA servers. This could leave actuators in a dangerous state.
-2. **Manual Override:** Instruct the plant operators to switch the machinery to **Manual Mode** (using physical buttons/levers) to ensure safety. 
-3. **Isolate the IT-OT Boundary:** Disconnect the Industrial DMZ from the corporate IT network immediately to prevent the ransomware from spreading to other factories.
+## 3. Containment decision
+1. There is no universal instruction to keep PLCs/SCADA powered on or to shut them down. The control-room supervisor and process-safety authority decide based on process state, hazards and approved emergency procedures.
+2. Do not disconnect the industrial DMZ, switches, PLC links or remote-access paths automatically. Assess the actual attack path and process consequences; apply a documented, approved containment action.
+3. Prefer reversible, narrowly scoped controls where effective, such as disabling a confirmed compromised remote account or restricting a specific conduit, with engineering approval and monitoring.
+4. Record the decision, approver, time, expected process impact, rollback and verification.
 
-### Phase 2: Containment (First 2 Hours)
-1. **Network Segmentation:** If the ransomware is spreading within the OT network, disconnect the compromised network switches (Level 2 and 3) from the Level 1 PLCs. 
-2. **Use Portable Media:** If you need to transfer data out for forensics, use freshly formatted USB drives with a known hash. Do not connect an infected laptop to the OT network.
+## 4. Evidence and recovery
+1. Use trained OT/forensic personnel and approved acquisition methods. Do not introduce portable media into OT unless the site procedure authorises it and the media has been checked and controlled.
+2. Preserve PLC logic, configuration, firmware versions, engineering project files and relevant logs before changes where safe and feasible.
+3. Do not wipe or rebuild OT workstations until evidence, vendor dependencies, validated golden images, licences and recovery procedures have been assessed.
+4. Restore only from trusted, tested backups. Validate configuration, safety functions, communications and process behaviour with engineering and operations before reconnecting or restarting.
+5. Resume production in stages under the site's approved restart and change-control process.
 
-### Phase 3: Eradication & Recovery (Hours 4+)
-1. **Rebuild from Scratch:** Do not attempt to "clean" an infected OT workstation. Wipe it and rebuild it from a known-good image.
-2. **Validate Backups:** Restore the SCADA configurations from the offline, immutable backups. Verify the integrity of the PLC firmware before reconnecting.
-3. **Controlled Restart:** Work with the plant engineers to gradually bring the systems back online. Test one machine at a time before restarting the full production line.
+## 5. Regulatory and external reporting
+1. Determine whether the affected legal entity and activity fall within NIS2 scope and whether the event meets the significant-incident criteria. Identify the CSIRT or competent authority designated under national implementation; do not assume ANSSI is always the recipient.
+2. Assess other applicable regimes and contractual obligations separately. Do not assume DORA applies to an industrial operator merely because financial systems are affected.
+3. If environmental, worker or public safety is affected, follow the applicable emergency and sector-specific notification procedures.
+4. Preserve scope decisions, trigger timestamps, approvals, submissions and acknowledgements.
 
-### Phase 4: Reporting
-1. **NIS2 Reporting:** Because this is an essential entity, report the incident to the national authority (ANSSI) within the required timeline.
-2. **Regulatory Bodies:** If environmental safety was breached, notify the local environmental agency.
-
+## 6. Closure
+Close only after safe operation is confirmed by authorised process personnel, affected assets and access paths are reviewed, evidence is retained, residual risks are accepted by the proper owner and corrective actions have accountable owners and dates.
