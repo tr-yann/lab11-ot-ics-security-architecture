@@ -1,25 +1,24 @@
-﻿[Read in English](iec62443-mapping_en.md) | Version Française
+[Read in English](iec62443-mapping_en.md) | Version Française
 
-# Mapping des Contrôles IEC 62443
+# Correspondance des contrôles IEC 62443
 
-## 1. La Norme
-L'IEC 62443 est la principale norme internationale pour la sécurité des systèmes d'automatisation et de contrôle industriels (IACS). Contrairement à l'ISO 27001 (qui est axée sur l'IT), l'IEC 62443 répond aux exigences uniques de l'OT : la sécurité physique, la disponibilité et la résilience.
+## 1. Famille de normes
+La série IEC 62443 regroupe des normes internationales relatives à la sécurité des systèmes d'automatisation et de contrôle industriels (IACS). Ses différentes parties traitent des programmes de sécurité, de l'analyse des risques, des exigences applicables aux systèmes et de celles applicables aux composants. Toute correspondance de contrôle doit identifier la partie et l'exigence pertinentes ; un numéro isolé sans ce contexte est ambigu.
 
-## 2. Le Modèle des Zones et Conduits
-Le cœur de l'IEC 62443 est le modèle "Zones and Conduits" (Zones et Conduits), qui s'aligne parfaitement sur le Modèle Purdue :
-- **Zones :** Regroupements d'actifs physiques ou logiques qui partagent les mêmes exigences de sécurité (ex: la "Zone Robotique" ou la "Zone SCADA").
-- **Conduits :** Les chemins de communication entre les zones (ex: le pare-feu entre la Zone SCADA et la DMZ).
+## 2. Zones et conduits
+Le concept de zones et de conduits regroupe les actifs ayant des exigences de sécurité communes et définit les chemins de communication contrôlés entre eux. Le modèle de référence Purdue peut éclairer l'architecture, mais il ne remplace ni une analyse des risques IEC 62443 ni la définition d'un niveau cible de sécurité.
 
-## 3. Mapping des Contrôles Clés
+## 3. Sélection d'exigences système IEC 62443-3-3
 
-| Contrôle IEC 62443 | Description | Implémentation dans ce Lab |
-| :--- | :--- | :--- |
-| **1.1 Identification de l'Utilisateur** | S'assurer que les utilisateurs ont des identifiants uniques. | Imposer des identifiants uniques pour les opérateurs SCADA. Pas de comptes partagés. |
-| **1.2 Gestion des Comptes** | Gérer le cycle de vie des comptes. | Révoquer l'accès immédiatement quand un ingénieur quitte l'entreprise. |
-| **3.1 Intégrité des Communications** | Protéger les données en transit. | Utiliser des VPNs ou des tunnels chiffrés pour l'accès de maintenance à distance. |
-| **4.1 Sécurité des Dispositifs** | Sécuriser les dispositifs physiques (PLC). | Activer la protection par mot de passe sur l'interface de configuration du PLC. Désactiver les ports inutilisés. |
-| **5.1 Segmentation Réseau** | Séparer les réseaux en zones. | Implémenter la DMZ entre le Niveau 3 et le Niveau 4. Utiliser des pare-feux industriels, pas des pare-feux IT. |
+| Exigence | Description | Exemple d'implémentation dans ce lab |
+|---|---|---|
+| **SR 1.1 – Identification et authentification des utilisateurs humains** | Identifier et authentifier les utilisateurs humains. | Utiliser des comptes individuels pour les utilisateurs SCADA et d'ingénierie ; interdire les identités opérateur partagées lorsque cela est techniquement possible. |
+| **SR 1.3 – Gestion des comptes** | Gérer le cycle de vie des comptes utilisateurs. | Approuver, revoir et révoquer les comptes au moyen de procédures documentées d'arrivée, de mobilité et de départ. |
+| **SR 3.1 – Intégrité des communications** | Protéger l'intégrité des informations en transit. | Utiliser des protocoles authentifiés et protégés en intégrité ou des tunnels sécurisés pour les chemins de maintenance à distance autorisés. |
+| **SR 4.1 – Confidentialité de l'information** | Protéger les informations contre toute divulgation non autorisée. | Protéger les données d'ingénierie sensibles et les identifiants stockés ou transmis, selon le risque et les capacités du système. |
+| **SR 5.1 – Segmentation réseau** | Segmenter le système de contrôle en zones et conduits. | Définir des zones OT et des conduits strictement contrôlés ; utiliser des pare-feux et des outils de supervision adaptés au contexte industriel. |
 
-## 4. Le Principe "La Sécurité d'Abord"
-Tout contrôle implémenté doit être évalué par rapport au risque de dommage physique. Un patch logiciel qui fait planter un PLC est pire que la vulnérabilité qu'il corrige. C'est pourquoi les environnements OT nécessitent des tests rigoureux dans un environnement de staging avant le déploiement.
+Ces exemples sont sélectifs et ne constituent pas une cartographie complète de conformité. L'applicabilité exacte et le niveau cible de sécurité doivent être établis au moyen d'une analyse des risques propre au site, en utilisant les parties pertinentes de la série IEC 62443.
 
+## 4. Sécurité des procédés et gestion des changements
+Évaluer chaque contrôle et chaque changement de sécurité au regard des risques pour la sécurité des procédés et la disponibilité. Un correctif ou une modification de configuration qui déstabilise un automate ou une fonction de sécurité peut causer davantage de dommages que la vulnérabilité traitée. Tester les changements dans un environnement représentatif, obtenir l'approbation des opérations, définir des critères de retour arrière et planifier le déploiement avec les ingénieurs de contrôle du site.
