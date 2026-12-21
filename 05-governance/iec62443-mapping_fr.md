@@ -12,11 +12,11 @@ Le concept de zones et de conduits regroupe les actifs ayant des exigences de s�
 
 | Exigence | Description | Exemple d'implémentation dans ce lab |
 |---|---|---|
-| **SR 1.1 – Identification et authentification des utilisateurs humains** | Identifier et authentifier les utilisateurs humains. | Utiliser des comptes individuels pour les utilisateurs SCADA et d'ingénierie ; interdire les identités opérateur partagées lorsque cela est techniquement possible. |
-| **SR 1.3 – Gestion des comptes** | Gérer le cycle de vie des comptes utilisateurs. | Approuver, revoir et révoquer les comptes au moyen de procédures documentées d'arrivée, de mobilité et de départ. |
-| **SR 3.1 – Intégrité des communications** | Protéger l'intégrité des informations en transit. | Utiliser des protocoles authentifiés et protégés en intégrité ou des tunnels sécurisés pour les chemins de maintenance à distance autorisés. |
-| **SR 4.1 – Confidentialité de l'information** | Protéger les informations contre toute divulgation non autorisée. | Protéger les données d'ingénierie sensibles et les identifiants stockés ou transmis, selon le risque et les capacités du système. |
-| **SR 5.1 – Segmentation réseau** | Segmenter le système de contrôle en zones et conduits. | Définir des zones OT et des conduits strictement contrôlés ; utiliser des pare-feux et des outils de supervision adaptés au contexte industriel. |
+| **SR 1.1 - Identification et authentification des utilisateurs humains** | Identifier et authentifier les utilisateurs humains. | Utiliser des comptes individuels pour les utilisateurs SCADA et d'ingénierie ; interdire les identités opérateur partagées lorsque cela est techniquement possible. |
+| **SR 1.3 - Gestion des comptes** | Gérer le cycle de vie des comptes utilisateurs. | Approuver, revoir et révoquer les comptes au moyen de procédures documentées d'arrivée, de mobilité et de départ. |
+| **SR 3.1 - Intégrité des communications** | Protéger l'intégrité des informations en transit. | Utiliser des protocoles authentifiés et protégés en intégrité ou des tunnels sécurisés pour les chemins de maintenance à distance autorisés. |
+| **SR 4.1 - Confidentialité de l'information** | Protéger les informations contre toute divulgation non autorisée. | Protéger les données d'ingénierie sensibles et les identifiants stockés ou transmis, selon le risque et les capacités du système. |
+| **SR 5.1 - Segmentation réseau** | Segmenter le système de contrôle en zones et conduits. | Définir des zones OT et des conduits strictement contrôlés ; utiliser des pare-feux et des outils de supervision adaptés au contexte industriel. |
 
 Ces exemples sont sélectifs et ne constituent pas une cartographie complète de conformité. L'applicabilité exacte et le niveau cible de sécurité doivent être établis au moyen d'une analyse des risques propre au site, en utilisant les parties pertinentes de la série IEC 62443.
 
