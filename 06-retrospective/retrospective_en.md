@@ -7,11 +7,11 @@
 - **OT vs IT Mindset:** Writing the incident response playbook forced a complete shift in priorities. In IT, you unplug the cable. In OT, you communicate with the plant engineer before touching a cable, because unplugging it might stop a cooling pump.
 
 ## What I Would Do Differently
-- **Hands-on Protocol Analysis:** I would add a section where we use Wireshark to capture the Modbus traffic and show that it is unencrypted. This would prove to a CTO that anyone on the OT network can read the PLC commands.
+- **Protocol analysis in an isolated lab:** I would add a controlled Wireshark exercise using synthetic Modbus traffic between isolated virtual endpoints. The exercise should identify which fields are observable in the selected protocol variant and configuration. It must not be run on a live plant network or used to infer that every OT segment is equally exposed.
 - **Physical Security:** I would include a section on physical security (e.g., locking the server cabinets in the factory). In OT, a USB stick plugged into a PLC is often a bigger threat than a remote hacker.
 
 ## Residual Risks
-- The virtual PLC in Docker does not have the same real-world latency or hardware constraints as a physical Siemens or Rockwell PLC.
+- The virtual PLC in Docker does not reproduce the timing, safety, vendor-specific behaviour or hardware constraints of a physical controller. Any protocol demonstration is limited to the isolated lab topology and software versions documented with the exercise.
 - IEC 62443 compliance requires a full asset inventory and network diagram of the physical plant, which is often missing in older factories.
 
 ## Evidence and interpretation note

@@ -7,11 +7,11 @@
 - **L'État d'Esprit OT vs IT :** Rédiger le playbook de réponse aux incidents a forcé un changement complet de priorités. En IT, vous débranchez le câble. En OT, vous communiquez avec l'ingénieur de l'usine avant de toucher un câble, car le débrancher pourrait arrêter une pompe de refroidissement.
 
 ## Ce que je ferais différemment
-- **Analyse de Protocole Pratique :** J'ajouterais une section où nous utilisons Wireshark pour capturer le trafic Modbus et montrer qu'il n'est pas chiffré. Cela prouverait à un CTO que n'importe qui sur le réseau OT peut lire les commandes du PLC.
+- **Analyse protocolaire en laboratoire isolé :** J’ajouterais un exercice Wireshark contrôlé utilisant du trafic Modbus synthétique entre des points de terminaison virtuels isolés. L’exercice devrait identifier les champs observables dans la variante et la configuration étudiées. Il ne doit pas être exécuté sur un réseau d’usine en production ni servir à conclure que tous les segments OT présentent la même exposition.
 - **Sécurité Physique :** J'inclurais une section sur la sécurité physique (ex: verrouiller les armoires serveurs dans l'usine). En OT, une clé USB branchée sur un PLC est souvent une menace plus importante qu'un hacker à distance.
 
 ## Risques Résiduels
-- Le PLC virtuel dans Docker n'a pas la même latence réelle ou les mêmes contraintes matérielles qu'un PLC physique Siemens ou Rockwell.
+- Le PLC virtuel dans Docker ne reproduit ni les contraintes temporelles et matérielles, ni les comportements propres aux fournisseurs, ni les exigences de sûreté d’un contrôleur physique. Toute démonstration protocolaire est limitée à la topologie de laboratoire isolée et aux versions logicielles documentées avec l’exercice.
 - La conformité IEC 62443 nécessite un inventaire complet des actifs et un schéma réseau de l'usine physique, ce qui est souvent absent dans les usines plus anciennes.
 
 ## Note sur les preuves et l'interprétation
