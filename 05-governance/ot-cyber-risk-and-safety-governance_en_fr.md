@@ -17,6 +17,10 @@ Safety and process integrity take precedence over cyber containment actions that
 ## Risk assessment dimensions
 Assess consequence to people and environment, process safety, product quality, availability, equipment integrity, environmental compliance, recovery time, remote connectivity, system exposure, vendor dependency and the ability to operate safely in a degraded mode.
 
+## Cryptographic lifecycle and supplier readiness
+
+Include cryptographic dependencies in the OT asset and supplier inventory: controller and engineering-workstation firmware signing, remote-access gateways, VPNs, certificates, PKI, HSMs, secure boot and vendor maintenance channels. Record algorithm and protocol dependencies, hardware/firmware upgrade constraints, support lifecycle, vendor roadmap, safety and availability impact, compensating controls, replacement options, accountable owner and review date. Prioritise critical and long-lived equipment, and require cryptographic agility and post-quantum readiness evidence in procurement and lifecycle decisions. Do not apply a cryptographic or firmware change to a live process without vendor validation, engineering review, safety assessment, approved change control and a tested recovery path.
+
 ## Minimum governance artefacts
 - OT asset and service inventory with criticality, owner, zone/conduit and lifecycle state.
 - Approved remote-access register and periodic access recertification.
