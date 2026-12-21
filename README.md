@@ -7,7 +7,7 @@
 English Version (Scroll down for French Version)
 
 ## Business Problem
-A manufacturing plant connects its Operational Technology (OT) network to the corporate IT network to enable remote monitoring and predictive maintenance. While this improves efficiency, it exposes industrial control systems (ICS) to ransomware and nation-state attacks. The CISO and Plant Manager need an architecture that enables IT/OT convergence while strictly adhering to the Purdue Model and IEC 62443 standards.
+This fictional manufacturing-plant scenario examines the connection of an Operational Technology (OT) network to corporate IT for remote monitoring and maintenance. The exercise considers the resulting exposure of industrial control systems (ICS) and develops an architecture for governed IT/OT connectivity using Purdue-model zoning and selected IEC 62443 concepts. It is not an assessment of a real plant.
 
 ## Key Features
 - **Purdue Model implementation:** Designing the network segmentation from Level 0 (Physical Process) to Level 5 (Enterprise Network).
@@ -45,7 +45,7 @@ The simulator uses PyModbus 3.16.3, runs as UID 10001, drops Linux capabilities,
 # Lab 11 : Architecture de Sécurité OT ICS
 
 ## Le Problème Métier
-Une usine de fabrication connecte son réseau de Technologie Opérationnelle (OT) au réseau informatique de l'entreprise (IT) pour permettre la surveillance à distance et la maintenance prédictive. Bien que cela améliore l'efficacité, cela expose les systèmes de contrôle industriels (ICS) aux rançongiciels et aux attaques d'États-nations. Le CISO et le Directeur de l'Usine ont besoin d'une architecture qui permet la convergence IT/OT tout en respectant strictement le Modèle Purdue et les normes IEC 62443.
+Ce scénario fictif d’usine examine la connexion d’un réseau de technologie opérationnelle (OT) au réseau informatique de l’entreprise (IT) pour la surveillance et la maintenance à distance. L’exercice étudie l’exposition qui en résulte pour les systèmes de contrôle industriels (ICS) et développe une architecture de connectivité IT/OT gouvernée à partir du zonage du modèle Purdue et de certains concepts de l’IEC 62443. Il ne s’agit pas de l’évaluation d’une usine réelle.
 
 ## Fonctionnalités Clés
 - **Implémentation du Modèle Purdue :** Conception de la segmentation réseau du Niveau 0 (Processus Physique) au Niveau 5 (Réseau d'Entreprise).
