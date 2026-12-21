@@ -10,7 +10,7 @@ English Version (Scroll down for French Version)
 This fictional manufacturing-plant scenario examines the connection of an Operational Technology (OT) network to corporate IT for remote monitoring and maintenance. The exercise considers the resulting exposure of industrial control systems (ICS) and develops an architecture for governed IT/OT connectivity using Purdue-model zoning and selected IEC 62443 concepts. It is not an assessment of a real plant.
 
 ## Key Features
-- **Purdue Model implementation:** Designing the network segmentation from Level 0 (Physical Process) to Level 5 (Enterprise Network).
+- **Extended Purdue-style zoning:** Designing segmentation from Level 0 (physical process) through the enterprise network. The repository uses an extended Level 5 representation; actual zone and conduit design must be validated against the site's architecture and IEC 62443 risk assessment.
 - **Virtualized OT Environment:** A Docker-based simulation of an Industrial Control System (Modbus protocol) to demonstrate the risks of IT/OT convergence.
 - **OT Incident Response:** A specialized playbook for responding to cyber incidents in an industrial environment (where safety and uptime are more critical than data confidentiality).
 - **IEC 62443 Mapping:** Aligning the architecture with the international standard for industrial automation and control systems security.
@@ -48,7 +48,7 @@ The simulator uses PyModbus 3.16.3, runs as UID 10001, drops Linux capabilities,
 Ce scénario fictif d’usine examine la connexion d’un réseau de technologie opérationnelle (OT) au réseau informatique de l’entreprise (IT) pour la surveillance et la maintenance à distance. L’exercice étudie l’exposition qui en résulte pour les systèmes de contrôle industriels (ICS) et développe une architecture de connectivité IT/OT gouvernée à partir du zonage du modèle Purdue et de certains concepts de l’IEC 62443. Il ne s’agit pas de l’évaluation d’une usine réelle.
 
 ## Fonctionnalités Clés
-- **Implémentation du Modèle Purdue :** Conception de la segmentation réseau du Niveau 0 (Processus Physique) au Niveau 5 (Réseau d'Entreprise).
+- **Zonage étendu de type Purdue :** Conception de la segmentation depuis le Niveau 0 (processus physique) jusqu’au réseau d’entreprise. Le dépôt utilise une représentation étendue de niveau 5 ; la conception réelle des zones et conduits doit être validée au regard de l’architecture du site et de l’analyse de risques IEC 62443.
 - **Environnement OT Virtualisé :** Une simulation Docker d'un Système de Contrôle Industriel (protocole Modbus) pour démontrer les risques de la convergence IT/OT.
 - **Réponse aux Incidents OT :** Un playbook spécialisé pour répondre aux incidents cyber dans un environnement industriel (où la sécurité physique et la disponibilité sont plus critiques que la confidentialité des données).
 - **Mapping IEC 62443 :** Alignement de l'architecture sur la norme internationale pour la sécurité des systèmes d'automatisation et de contrôle industriels.
