@@ -12,11 +12,11 @@ The zones-and-conduits concept groups assets with common security requirements a
 
 | Requirement | Description | Example implementation in this lab |
 |---|---|---|
-| **SR 1.1 – Human user identification and authentication** | Identify and authenticate human users. | Use individual accounts for SCADA and engineering users; prohibit shared operator identities where technically feasible. |
-| **SR 1.3 – Account management** | Manage user accounts through their lifecycle. | Approve, review and revoke accounts through documented joiner/mover/leaver procedures. |
-| **SR 3.1 – Communication integrity** | Protect the integrity of information in transit. | Use authenticated, integrity-protected protocols or secure tunnels for approved remote maintenance paths. |
-| **SR 4.1 – Information confidentiality** | Protect information against unauthorised disclosure. | Protect sensitive engineering data and credentials in storage and transit, according to risk and system capability. |
-| **SR 5.1 – Network segmentation** | Segment the control system into zones and conduits. | Define OT zones and tightly controlled conduits; use industrially appropriate firewalls and monitoring. |
+| **SR 1.1 - Human user identification and authentication** | Identify and authenticate human users. | Use individual accounts for SCADA and engineering users; prohibit shared operator identities where technically feasible. |
+| **SR 1.3 - Account management** | Manage user accounts through their lifecycle. | Approve, review and revoke accounts through documented joiner/mover/leaver procedures. |
+| **SR 3.1 - Communication integrity** | Protect the integrity of information in transit. | Use authenticated, integrity-protected protocols or secure tunnels for approved remote maintenance paths. |
+| **SR 4.1 - Information confidentiality** | Protect information against unauthorised disclosure. | Protect sensitive engineering data and credentials in storage and transit, according to risk and system capability. |
+| **SR 5.1 - Network segmentation** | Segment the control system into zones and conduits. | Define OT zones and tightly controlled conduits; use industrially appropriate firewalls and monitoring. |
 
 These are selected examples, not a complete compliance mapping. The exact applicability and target security level must be established through a site-specific risk assessment using the relevant IEC 62443 parts.
 
