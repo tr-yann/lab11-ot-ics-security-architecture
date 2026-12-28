@@ -1,4 +1,4 @@
-[Read in English](iec62443-mapping_en.md) | Version Française
+[Read in English](iec62443-mapping.en.md) | Version Française
 
 # Correspondance des contrôles IEC 62443
 

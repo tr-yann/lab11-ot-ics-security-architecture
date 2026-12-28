@@ -1,4 +1,4 @@
-﻿# Lab 11: OT ICS Security Architecture
+# Lab 11: OT ICS Security Architecture
 
 [English](#english-version) | [Français](#french-version)
 
@@ -82,15 +82,15 @@ Le simulateur utilise PyModbus 3.16.3, s'exécute avec l'UID 10001, supprime les
 
 ## Advanced threat and resilience assurance / Assurance des menaces et de la résilience
 
-- [Advanced threat and resilience assurance (EN/FR)](docs/ADVANCED_THREAT_AND_RESILIENCE_ASSURANCE_EN_FR.md)
+- [Advanced threat and resilience assurance (EN/FR)](docs/ADVANCED_THREAT_AND_RESILIENCE_ASSURANCE.en-fr.md)
 
 
 ## OT zone and conduit design assurance / Assurance des zones et conduits OT
 
-- [OT zone and conduit assurance methodology (EN/FR)](05-governance/ot-zone-conduit-assurance_en_fr.md)
+- [OT zone and conduit assurance methodology (EN/FR)](05-governance/ot-zone-conduit-assurance.en-fr.md)
 - [Deterministic architecture policy checker](03-implementation/ot_conduit_assurance.py)
 - [Automated architecture assurance tests](tests/test_ot_conduit_assurance.py)
 
 ## Governance and assurance work product / Livrable de gouvernance et d'assurance
 
-- [ot cyber risk and safety governance (EN/FR)](05-governance/ot-cyber-risk-and-safety-governance_en_fr.md)
+- [ot cyber risk and safety governance (EN/FR)](05-governance/ot-cyber-risk-and-safety-governance.en-fr.md)

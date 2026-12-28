@@ -1,4 +1,4 @@
-[Lire en Français](iec62443-mapping_fr.md) | English Version
+[Lire en Français](iec62443-mapping.fr.md) | English Version
 
 # IEC 62443 Control Mapping
 

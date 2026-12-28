@@ -1,4 +1,4 @@
-﻿[Lire en Français](ot-soc-monitoring-edr-constraints_fr.md) | English Version
+[Lire en Français](ot-soc-monitoring-edr-constraints.fr.md) | English Version
 
 # OT SOC, Monitoring and EDR Constraints
 

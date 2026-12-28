@@ -1,4 +1,4 @@
-[Read in English](purdue-model_en.md) | Version Française
+[Read in English](purdue-model.en.md) | Version Française
 
 # Modèle Purdue pour les systèmes de contrôle industriels
 
