@@ -93,3 +93,10 @@ def test_architecture_rejects_duplicate_ids_and_invalid_ports():
                 conduit_id="C-IT-OT-01", source_zone="idmz", destination_zone="idmz"
             )),
         )
+
+
+def test_wildcard_protocol_and_non_boolean_safety_designation_are_rejected():
+    with pytest.raises(ValueError, match="wildcard protocols"):
+        conduit(protocol="any")
+    with pytest.raises(ValueError, match="safety_critical must be boolean"):
+        Zone("cell", "Cell area", 1, 4, safety_critical="yes")
