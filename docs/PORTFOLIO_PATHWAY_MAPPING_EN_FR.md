@@ -1,28 +1,35 @@
-# Portfolio Pathway Mapping / Cartographie des parcours
+# lab11-ot-ics-security-architecture — Dual-door pathway application / Application aux parcours des deux portes
 
-**Status / Statut:** Planned portfolio enhancement. This maps intended applications; it does not claim all deliverables are complete or validated. / Amélioration prévue. Ce document décrit les usages visés et ne prétend pas que tous les livrables sont achevés ou validés.
+**Professional identity / Identité professionnelle:** A primary; B supporting.
 
-## Identity / Identité
-- **Primary door / Porte principale:** A
-- **Scope / Périmètre:** Industrial asset inventory, Purdue/IEC 62443 mapping, segmentation, safety constraints, threat scenarios and recovery.
+## Scope / Périmètre
+
+Industrial and critical-infrastructure cybersecurity, OT/ICS zoning, Purdue architecture, IEC 62443 concepts, safety constraints, incident response and recovery.
 
 ## Five pathways / Cinq parcours
-- **Employment / Emploi:** industrial cybersecurity leadership
-- **Entrepreneurship and consulting / Entrepreneuriat et conseil:** authorised OT/ICS assessment
-- **Doctoral research / Recherche doctorale:** industrial cyber-physical resilience
-- **Institutional and international / Institutionnel et international:** critical-infrastructure resilience
-- **Investment and enterprise development / Investissement et développement d'entreprise:** operational continuity and industrial investment risk.
 
-## Expected evidence / Preuves attendues
-- Executive case study with problem, scope, approach, decisions, evidence and limitations / Étude de cas exécutive avec problème, périmètre, démarche, décisions, preuves et limites.
-- Reproducible implementation or documented analytical method / Mise en œuvre reproductible ou méthode d'analyse documentée.
-- Validation record distinguishing tests, simulation, live-context validation and independent review / Relevé distinguant tests, simulation, validation en contexte et revue indépendante.
-- Consulting scope, assumptions, exclusions, client inputs and deliverables where relevant / Périmètre conseil, hypothèses, exclusions, contributions du client et livrables.
-- Research note only where question, sources, methodology and ethics are defensible / Note de recherche uniquement si question, sources, méthode et éthique sont défendables.
+| Pathway | Status | Subject-specific evidence and intended output |
+|---|---|---|
+| EMP | **Primary** | Senior OT/ICS security architecture and industrial CISO case: zones/conduits, safety-security governance, risk treatment, monitoring and recovery. |
+| CONSULT | **Primary** | Authorised OT architecture review: asset and zone inventory, conduit design assurance, risk scenarios, safety interfaces and prioritised roadmap. |
+| PHD | **Primary** | Non-AI research direction on cyber-physical resilience, OT governance, safety-security coordination and cross-site industrial risk management. |
+| INST | **Primary** | Critical-infrastructure resilience, public-private coordination, sector dependencies and cross-agency incident governance. |
+| ENTERPRISE | **Supporting** | Industrial continuity, operational risk, safety exposure and capital prioritisation for resilient production. |
 
-## Boundaries / Limites
-Use isolated simulation environments. Never test operational OT without explicit authorisation and safety controls.
+## Implemented or documented evidence / Preuves implémentées ou documentées
 
-Do not present portfolio artefacts as prior client delivery, production deployment, certification, academic credit or completed empirical research unless evidenced. Label synthetic data, simulations and desk research. / Ne pas présenter les artefacts comme des missions client, déploiements en production, certifications, crédits académiques ou recherches empiriques achevées sans preuves. Identifier les données synthétiques, simulations et recherches documentaires.
+Isolated PLC simulator, Purdue/IEC 62443 architecture material, OT incident playbooks and deterministic zone/conduit design assurance checker.
 
-See the [Dual-Track Professional Portfolio Master Specification](https://github.com/tr-yann/tr-yann/blob/main/docs/PORTFOLIO_MASTER_SPEC_EN.md) for shared standards and completion gates.
+## Assurance boundaries / Limites d'assurance
+
+The simulator is bound to a local training environment. No live plant, PLC or operational network testing is claimed. Design findings do not establish IEC 62443 conformity.
+
+Portfolio artefacts are not prior client engagements, production deployments, certifications, academic credits or completed empirical research unless separately evidenced. Synthetic fixtures, simulations and desk research must remain labelled.
+
+Les artefacts du portfolio ne constituent pas des missions client antérieures, des déploiements en production, des certifications, des crédits académiques ou des recherches empiriques achevées sans preuves distinctes. Les fixtures synthétiques, simulations et recherches documentaires doivent rester identifiées.
+
+## Governing matrix / Matrice de référence
+
+See the [Dual-Door Portfolio Pathway Matrix](https://github.com/tr-yann/tr-yann/blob/main/docs/PORTFOLIO_PATHWAY_MATRIX_EN_FR.md) and [Master Specification](https://github.com/tr-yann/tr-yann/blob/main/docs/PORTFOLIO_MASTER_SPEC_EN.md) for shared definitions, MSc IBM alignment, research boundaries and completion gates.
+
+Voir la [matrice des parcours du portfolio à double identité](https://github.com/tr-yann/tr-yann/blob/main/docs/PORTFOLIO_PATHWAY_MATRIX_EN_FR.md) et la [spécification directrice](https://github.com/tr-yann/tr-yann/blob/main/docs/PORTFOLIO_MASTER_SPEC_EN.md) pour les définitions communes, la correspondance MSc IBM, les limites de recherche et les critères de clôture.
