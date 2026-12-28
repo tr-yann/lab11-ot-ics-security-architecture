@@ -20,8 +20,12 @@ class Zone:
     safety_critical: bool = False
 
     def __post_init__(self) -> None:
-        if not self.zone_id.strip() or not self.name.strip():
-            raise ValueError("zone_id and name are required")
+        if not isinstance(self.zone_id, str) or not self.zone_id.strip():
+            raise ValueError("zone_id is required")
+        if not isinstance(self.name, str) or not self.name.strip():
+            raise ValueError("name is required")
+        if type(self.safety_critical) is not bool:
+            raise ValueError("safety_critical must be boolean")
         if isinstance(self.purdue_level, bool) or not isinstance(self.purdue_level, int) or not 0 <= self.purdue_level <= 5:
             raise ValueError("purdue_level must be an integer from 0 to 5")
         if isinstance(self.target_security_level, bool) or not isinstance(self.target_security_level, int) or not 1 <= self.target_security_level <= 4:
@@ -56,8 +60,11 @@ class Conduit:
             "conduit_id", "source_zone", "destination_zone", "protocol",
             "purpose", "owner", "approval_reference", "risk_assessment_reference",
         ):
-            if not getattr(self, field).strip():
+            value = getattr(self, field)
+            if not isinstance(value, str) or not value.strip():
                 raise ValueError(f"{field} is required")
+        if self.protocol.strip().lower() in {"*", "any", "all"}:
+            raise ValueError("wildcard protocols are not permitted")
         if self.direction not in ("unidirectional", "bidirectional"):
             raise ValueError("direction must be unidirectional or bidirectional")
         if not self.ports:
