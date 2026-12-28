@@ -1,4 +1,4 @@
-# lab11-ot-ics-security-architecture — Dual-door pathway application / Application aux parcours des deux portes
+# lab11-ot-ics-security-architecture - Dual-door pathway application / Application aux parcours des deux portes
 
 **Professional identity / Identité professionnelle:** A primary; B supporting.
 
@@ -12,7 +12,7 @@ Industrial and critical-infrastructure cybersecurity, OT/ICS zoning, Purdue arch
 |---|---|---|
 | EMP | **Primary** | Senior OT/ICS security architecture and industrial CISO case: zones/conduits, safety-security governance, risk treatment, monitoring and recovery. |
 | CONSULT | **Primary** | Authorised OT architecture review: asset and zone inventory, conduit design assurance, risk scenarios, safety interfaces and prioritised roadmap. |
-| PHD | **Primary** | Non-AI research direction on cyber-physical resilience, OT governance, safety-security coordination and cross-site industrial risk management. |
+| PHD | **Primary** | Non-automated decision systems research direction on cyber-physical resilience, OT governance, safety-security coordination and cross-site industrial risk management. |
 | INST | **Primary** | Critical-infrastructure resilience, public-private coordination, sector dependencies and cross-agency incident governance. |
 | ENTERPRISE | **Supporting** | Industrial continuity, operational risk, safety exposure and capital prioritisation for resilient production. |
 
