@@ -25,7 +25,7 @@ def conduit(**updates):
 def test_documented_adjacent_monitored_encrypted_conduit_has_no_findings():
     zones = (
         Zone("idmz", "Industrial DMZ", 3, 3, 3),
-        Zone("supervisory", "Supervisory zone", 2, 3, 2),
+        Zone("supervisory", "Supervisory zone", 2, 3, 3),
     )
     assert assess_conduit_architecture(zones, (conduit(),)) == ()
 
@@ -60,7 +60,7 @@ def test_unmonitored_and_unencrypted_conduit_is_flagged():
     zones = (Zone("idmz", "Industrial DMZ", 3, 3), Zone("hist", "Historian", 2, 2))
     findings = assess_conduit_architecture(
         zones,
-        (conduit(monitoring_enabled=False, encrypted_in_transit=False),),
+        (conduit(destination_zone="hist", monitoring_enabled=False, encrypted_in_transit=False),),
     )
     codes = {finding.code for finding in findings}
     assert "NO_CONDUIT_MONITORING" in codes
